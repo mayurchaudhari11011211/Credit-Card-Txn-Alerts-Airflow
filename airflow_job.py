@@ -53,8 +53,8 @@ with DAG(
         "environment_config": {
             "execution_config": {
                 "service_account": "715970340101-compute@developer.gserviceaccount.com",
-                "network_uri": "projects/mythic-aloe-457912-d5/global/networks/default",
-                "subnetwork_uri": "projects/mythic-aloe-457912-d5/regions/us-central1/subnetworks/default",
+                "network_uri": "projects/project-0fda5261-97fd-4f4f-9b6/global/networks/default",
+                "subnetwork_uri": "projects/project-0fda5261-97fd-4f4f-9b6/regions/us-central1/subnetworks/default",
             }
         },
     }
@@ -63,7 +63,7 @@ with DAG(
         task_id="run_credit_card_processing_job",
         batch=batch_details,
         batch_id=batch_id,
-        project_id="mythic-aloe-457912-d5",
+        project_id="project-0fda5261-97fd-4f4f-9b6",
         region="us-central1",
         gcp_conn_id="google_cloud_default",
     )
